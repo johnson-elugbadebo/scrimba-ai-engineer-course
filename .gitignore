@@ -1,0 +1,61 @@
+# Virtualenv folder names
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+*.local
+.env.local
+.env.*.local
+/.dev.vars
+.dev.vars
+
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Caches
+__pycache__/
+.mypy_cache/
+.ruff_cache/
+
+# Packaging
+dist/
+dist-ssr/
+build/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS / Windows noise
+.DS_Store
+Thumbs.db
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Settings
+.vscode
+.cursor/
+
+# Logs
+*.log
+
+# Coverage
+coverage.xml
+.coverage.*
+
+# Modules
+node_modules/
+
+# yarn
+.yarn
+.yarn/cache
+.yarn/install-state.gz
+.pnp.cjs
+.pnp.loader.mjs
